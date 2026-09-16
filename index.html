@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Иван Ярцев — директор проектов, антикризисный и интерим-менеджмент</title>
-  <meta name="description" content="Иван Ярцев — ИТ-менеджер с 20+ годами опыта, антикризисное управление командами, внедрение регуляторных и технологических проектов. IPMA Level C.">
+  <title>Ярцев Иван Михайлович - руководитель проектов и программ, финтех и банковский enterprise</title>
+  <meta name="description" content="Ярцев Иван Михайлович - руководитель проектов и программ в финтехе и банковском enterprise. 20+ лет в ИТ, 11 в «Сбербанке» и «Сбербанк-Технологиях». Удалённо или гибрид, готов выйти в течение недели.">
   <style>
     :root{
       --bg:#0e1116; --card:#161b22; --line:#243040;
@@ -27,7 +27,11 @@
     }
     .hero h1{font-size:2rem; line-height:1.2; letter-spacing:-.02em}
     .hero .role{color:var(--accent); font-weight:600; margin-top:6px; font-size:1.05rem}
-    .hero .cred{color:var(--muted); font-size:.95rem; margin-top:4px}
+    .availability{
+      display:inline-block; margin-top:12px;
+      background:var(--accent-soft); border:1px solid var(--accent); border-radius:999px;
+      padding:7px 16px; font-size:.95rem; font-weight:600; color:var(--text);
+    }
 
     section{margin-top:40px}
     h2{
@@ -35,6 +39,8 @@
       color:var(--muted); font-weight:700; margin-bottom:16px;
     }
     .lead{font-size:1.12rem; color:var(--text)}
+    .lead + .lead{margin-top:14px}
+    .lead.small{font-size:1rem; color:var(--muted)}
 
     /* Competencies */
     .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
@@ -48,8 +54,19 @@
       background:var(--card); border:1px solid var(--line); border-left:3px solid var(--accent);
       border-radius:10px; padding:16px 18px; margin-bottom:12px;
     }
-    .result b{color:var(--text)}
+    .result b{color:var(--text); display:block; margin-bottom:4px}
     .result span{color:var(--muted)}
+
+    /* Call to action */
+    .cta{
+      background:var(--card); border:1px solid var(--line); border-top:3px solid var(--accent);
+      border-radius:12px; padding:26px 24px;
+    }
+    .cta h2{
+      font-size:1.35rem; text-transform:none; letter-spacing:-.01em;
+      color:var(--text); line-height:1.3; margin-bottom:10px;
+    }
+    .cta p{color:var(--muted); margin-bottom:18px}
 
     /* Contacts */
     .contacts{display:flex; gap:12px; flex-wrap:wrap}
@@ -68,6 +85,9 @@
       .hero img{width:110px; height:110px}
       .hero h1{font-size:1.6rem}
       .grid{grid-template-columns:1fr}
+      .cta{padding:22px 18px}
+      .cta h2{font-size:1.2rem}
+      .contacts a{width:100%}
     }
   </style>
 </head>
@@ -75,33 +95,45 @@
   <main class="wrap">
 
     <header class="hero">
-      <img src="assets/ivan.jpg" alt="Иван Ярцев">
+      <img src="assets/ivan.jpg" alt="Ярцев Иван Михайлович">
       <div>
-        <h1>Иван Ярцев</h1>
-        <div class="role">Директор проектов · Руководитель портфеля проектов</div>
-        <div class="cred">Антикризисное управление · ИТ-трансформация · IPMA Level C®</div>
+        <h1>Ярцев Иван Михайлович</h1>
+        <div class="role">Руководитель проектов и программ. Финтех, банковский enterprise</div>
+        <div class="availability">Удалённо или гибрид. Готов выйти в течение недели.</div>
       </div>
     </header>
 
     <section>
       <h2>О себе</h2>
       <p class="lead">
-        ИТ-менеджер с 20+ годами опыта, из них 11 лет в банковском секторе и финтехе.
-        Управлял командами до 120 человек в режиме 24/7. Специализация — антикризисное
-        управление командами и внедрение регуляторных и технологических проектов.
-        Рассматриваю интерим и проектные роли в трансформации и антикризисном управлении.
+        20+ лет в ИТ, из них 11 в банке и финтехе - «Сбербанк» и «Сбербанк-Технологии».
+      </p>
+      <p class="lead">
+        Отвечал за депозитарное обслуживание в трёх дистанционных каналах банка: Сбербанк
+        Онлайн, СберБизнес и Сбербанк Инвестор 2.0. Этими каналами пользуются 84,8 млн частных
+        клиентов и 3 млн компаний, розничная брокерско-депозитарная база - 8,6 млн клиентов.
+        Портфель: три кросс-функциональные команды, около 30 человек, бюджет порядка
+        100 млн ₽ в год.
+      </p>
+      <p class="lead">
+        Веду регуляторные программы, где срок сдвинуть нельзя. Перевожу legacy-системы
+        на микросервисы, не останавливая обслуживание клиентов. Поднимаю команды после
+        массовых потерь состава.
+      </p>
+      <p class="lead small">
+        IPMA Level C®. МГТУ им. Баумана.
       </p>
     </section>
 
     <section>
       <h2>Ключевые компетенции</h2>
       <div class="grid">
-        <div class="chip">Управление проектами и портфелями (PMBOK, Scrum, Agile, IPMA)</div>
-        <div class="chip">Формирование и восстановление команд (до 120 чел.)</div>
-        <div class="chip">Управление рисками, изменениями и бюджетом</div>
-        <div class="chip">Управление бэклогом, приоритизация, дорожные карты</div>
-        <div class="chip">Миграции: монолит → микросервисы, импортозамещение ПО</div>
-        <div class="chip">Работа со стейкхолдерами и вендорами, защита перед бизнесом</div>
+        <div class="chip">Управление проектами и программами: PMBOK, IPMA, Scrum, Kanban</div>
+        <div class="chip">Регуляторные и импортозамещающие проекты в банке: 166 Указ Президента, ЗОКИИ</div>
+        <div class="chip">Депозитарное и брокерское обслуживание, ДБО</div>
+        <div class="chip">Миграции монолит → микросервисы под нагрузкой</div>
+        <div class="chip">Бюджет, риски, управление изменениями, работа с вендорами</div>
+        <div class="chip">Защита решений перед бизнесом и регуляторными комитетами</div>
       </div>
     </section>
 
@@ -109,41 +141,49 @@
       <h2>Избранные результаты</h2>
 
       <div class="result">
-        <b>Восстановление двух команд за 8 месяцев (2024).</b>
-        <span>Принял две команды депозитарного обслуживания с потерями 50–70% состава —
-        обе выведены на 100% годовых целей за 8 месяцев.</span>
+        <b>Восстановил две команды после потери 50-70% состава</b>
+        <span>2024, депозитарное обслуживание в СберБизнес и СберИнвестор. Набрал и адаптировал
+        людей, перестроил релизный процесс. Обе команды закрыли 100% годовых целей за 8 месяцев.</span>
       </div>
 
       <div class="result">
-        <b>Вендорозамещение по 166 Указу Президента / ЗОКИИ.</b>
-        <span>Закрыл импортозамещение сразу в трёх цифровых каналах: миграция на ЕФС,
-        отказ от IBM MQ, переход на новые платформы контейнеризации и виртуализации.</span>
+        <b>Закрыл вендорозамещение по 166 Указу Президента в канале СберБизнес</b>
+        <span>Перевёл на ЕФС, отказался от IBM MQ, перешёл на отечественные платформы
+        контейнеризации и виртуализации. Регуляторный срок, сдвигать нельзя - уложились.
+        Канал обслуживает 3 млн компаний.</span>
       </div>
 
       <div class="result">
-        <b>Монолит → микросервисы, депозитарное обслуживание.</b>
-        <span>Провёл программу перехода для депозитарного обслуживания в Сбербанк Онлайн —
-        завершил за 1,5 года вместо плановых 2 лет.</span>
+        <b>Провёл переход с монолита на микросервисы в Сбербанк Онлайн</b>
+        <span>Депозитарное обслуживание в канале с аудиторией больше 80 млн активных
+        пользователей. Программа закрыта за 1,5 года вместо плановых 2.</span>
       </div>
 
       <div class="result">
-        <b>Технологическая инфраструктура медиацентра, «Сочи 2014».</b>
-        <span>Командой 120 сотрудников и волонтёров в режиме 24/7 обеспечил бесперебойную
-        работу сервисов на протяжении всех Олимпийских и Паралимпийских игр.</span>
+        <b>Вывел в прод новые операции в Сбербанк Инвестор 2.0</b>
+        <span>Внебиржевой выкуп облигаций и вывод ценных бумаг во внешние депозитарии.
+        Приложение с 1,2 млн активных пользователей в месяц.</span>
+      </div>
+
+      <div class="result">
+        <b>Держал технологическую инфраструктуру Олимпиады в Сочи</b>
+        <span>Медиацентр «Горки» для мировых информагентств и телерадиовещателей.
+        Команда 120 человек, режим 24/7, все Олимпийские и Паралимпийские игры без простоев.</span>
       </div>
     </section>
 
-    <section>
-      <h2>Контакты</h2>
+    <section class="cta">
+      <h2>Ищу роль руководителя проектов или программ в финтехе и банковском enterprise</h2>
+      <p>Удалённо или гибрид. Готов обсудить задачу и выйти в течение недели.</p>
       <div class="contacts">
         <a href="mailto:imyartsev@gmail.com">✉ imyartsev@gmail.com</a>
-        <a href="https://linkedin.com/in/ivanyartsev" target="_blank" rel="noopener">in LinkedIn</a>
-        <a href="https://t.me/imyar" target="_blank" rel="noopener">✈ Telegram @imyar</a>
+        <a href="https://linkedin.com/in/ivanyartsev" target="_blank" rel="noopener">in linkedin.com/in/ivanyartsev</a>
+        <a href="https://t.me/imyar" target="_blank" rel="noopener">✈ @imyar</a>
       </div>
     </section>
 
     <footer>
-      © 2026 Иван Ярцев · Москва
+      © 2026 Ярцев Иван Михайлович
     </footer>
 
   </main>
